@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://joplinrestoration.com/sitemap.xml
